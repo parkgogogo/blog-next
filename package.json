@@ -13,6 +13,7 @@
   "dependencies": {
     "@octokit/rest": "^21.1.1",
     "@types/rss": "^0.0.32",
+    "@vercel/analytics": "2.0.1",
     "@wooorm/starry-night": "^3.9.0",
     "github-slugger": "^2.0.0",
     "gray-matter": "^4.0.3",
