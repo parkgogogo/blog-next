@@ -5,7 +5,14 @@ const nextConfig: NextConfig = {
     "/*": ["./src/lib/vendor/onig.wasm", "./src/content/**/*"],
   },
   async redirects() {
-    return [{ source: "/blog", destination: "/", permanent: true }];
+    return [
+      { source: "/blog", destination: "/", permanent: true },
+      {
+        source: "/links",
+        destination: "/?utm_source=x&utm_medium=profile",
+        permanent: false,
+      },
+    ];
   },
 };
 
